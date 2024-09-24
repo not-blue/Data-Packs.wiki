@@ -1,4 +1,4 @@
-This pack aims to make villagers show their appreciation a bit more when you defeat a raid by replacing the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a goat horn, block of ancient debris, netherite smithing template, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts!
+Village Hero+ aims to make villagers show their appreciation a bit more when you defeat a raid by replacing the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a goat horn, block of ancient debris, netherite smithing template, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts!
 
 A couple of notes: 
 
