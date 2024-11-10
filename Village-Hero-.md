@@ -1,15 +1,16 @@
-Village Hero+ aims to make villagers show their appreciation a bit more when you defeat a raid by replacing the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a goat horn, block of ancient debris, netherite smithing template, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts!
+<img src="https://github.com/not-blue/village-hero-plus/blob/main/pack.png" alt="Village Hero+ pack icon" align="right" width="200" height="200" />Village Hero+ aims to make villagers show their appreciation a bit more when you defeat a raid by updating the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a goat horn, block of ancient debris, netherite smithing template, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts! 
 
-A couple of notes: 
+Some notes: 
 
-- Bundles must be enabled, as they are part of the leatherworker's loot table.
-- The rare gifts from the butcher and leatherworker are luck potions, and the fletcher has a chance of giving arrows of luck. With this data pack, luck increases the chance of bonus rolls for additional gifts while a player has the Hero of the Village status.
-- Nitwits will still give you seeds and baby villagers will still give you poppies.
+- Bundles must be enabled if you're using Minecraft 1.21.1 or older, as they are part of the leatherworker's loot table.
+- The rare gifts from the butcher and leatherworker are luck potions, and the fletcher has a chance of giving arrows of luck. With this data pack, luck increases the chance of bonus rolls for additional gifts while a user has the Hero of the Village status.
+- Nitwits will still give you seeds, and pre-1.21.2, baby villagers will still give you poppies.
 
+## Guidelines for gifts
+I am always happy to receive suggestions for gifts! Here are the rough guidelines I use to determine whether a gift should be included in the loot table:
+- 
 
-## Full list of gifts for 1.21
-
-
+### Full list of gifts for 1.21
 <details> 
 <summary>Armorer</summary>
 
