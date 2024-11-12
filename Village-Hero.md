@@ -7,10 +7,318 @@ Some notes:
 - Nitwits will still give you seeds, and pre-1.21.2, baby villagers will still give you poppies.
 
 ## Guidelines for gifts
-I am always happy to receive suggestions for gifts! Here are the rough guidelines I use to determine whether a gift should be included in the loot table:
-- 
 
-### Full list of gifts for 1.21
+I am always happy to receive suggestions for gifts! Here are the rough guidelines I use* to determine whether a gift should be included in the loot table, as well as the chance a player will receive it:
+- Block should be obtainable in survival. I'm on the fence about reinforced deepslate because it can't be mined.
+- Finished products are preferred over "raw" states, e.g. cooked meats, polished block variants.
+- Avoid duplicating gifts among villagers, with a few exceptions.
+- No booby traps (e.g. infested blocks) -- the villagers are grateful you saved them!
+- Gifts should somehow reflect the villager's profession. It would not make sense, for example, for a farmer to give a trident.
+  - Baby villagers give small things they might pick up around the village -- flowers, seeds, sticks, etc. Occasionally one might give you their favorite doll (a totem of undying).
+  - Unemployed villagers give you items they own, found or made, like soup, bowls, sand, etc. Their rare gift is an emerald -- they are paying you for a job well done.
+- Loot tables are weighted based on several factors:
+  - Usefulness 
+  - Rarity in actual gameplay (rarer items have a lower chance of dropping)
+  - Official Minecraft rarity 
+- There is a 0.5% chance that a villager will give you a rare gift. For villagers that offer multiple rare gifts, like the armorer, there is a 0.5% chance that you will receive one of the gifts. For example, the armorer's rare gifts are an elytra or Silence armor trim; you have a 0.5% chance of receiving one of those two, but only a 0.25% chance of receiving an elytra.
+
+*These guidelines are not hard and fast rules.
+
+## Gift lists
+
+### 1.21.2-1.21.3 (in progress)
+<details> 
+<summary>Armorer</summary>
+
+| Gift                | Chance                |               
+|---------------------|-----------------------|
+| Enchanted chainmail armor     | 7.5% each piece       | 
+| Block of iron (1-4)            | 7.5%        |           
+| Anvil                          | 5%        |
+| Enchanted diamond armor       | 5% each piece         |
+| Wolf armor       | 5%         |
+| Netherite upgrade smithing template    | 2%       |
+| Armor trim (uncommon) | 2% each |
+| Armor trim (rare) |  1% each |
+| Elytra OR Silence armor trim       | 0.5%       |
+
+- Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
+- Rare armor trims: Eye, Spire, Vex, Ward
+</details>
+
+<details> 
+<summary>Baby</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Location-based gift | 50% |
+| Poppy    		 | 12.5%        | 
+| Dandelion       | 12.5%      | 
+| Stick  | 12.5%         |
+| Potato    | 12.5%         |
+| Totem of Undying     | 0.5%       |
+
+
+</details>
+
+<details> 
+<summary>Butcher</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Cooked meats (4-8)          | 12.5% each type      |
+| Rabbit stew     | 10%        | 
+| Feathers (4-8) | 10% | 
+| Sweet berries (1-4)  | 7.5%         |
+| Rabbit hide (1-4)    | 7.5%         |
+| Bone block (1-4) | 2% |
+| Luck potion     | 0.5%       |
+
+- Cooked meats: steak, chicken, mutton, porkchop, rabbit
+
+</details>
+
+<details> 
+<summary>Cartographer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Empty map (1-4)       | 25%        | 
+| Compass               | 20%        | 
+| Item frame (1-4)      | 20%        |  
+| Glow item frame (1-4) | 15%        |  
+| Spyglass              | 5%        |           
+| Lodestone (1-4)      | 5%        |
+| Surface exploration map      | 2% each        |
+| Ancient city map | 1.5% |
+| Recovery compass            | 0.5%       |
+
+- Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
+
+</details>
+
+<details> 
+<summary>Cleric</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Nether wart (8-16)         | 12.5%  | 
+| Lapis Lazuli (4-8)         | 12.5%  |  
+| Redstone dust (16-32)      | 12.5%  |  
+| Bottle O' Enchanting (1-4) | 12.5%  |
+| Glass bottle (4-8)         | 12.5%    |           
+| Glowstone dust (8-16)      | 7.5%  |
+| Ender pearl (4-8)          | 5%     |
+| Magma cream (1-8)          | 5%     |
+| Phantom membrane (1-4)     | 5%     |
+| Redstone block (4-8)       | 5%     |
+| Blaze rod (2-4)            | 2.5%   |
+| Ghast tear (4)             | 2.5%   |
+| Breeze rod (2-4)           | 2.5%   |
+| Dragon breath (4)          | 2%   |
+| Ancient debris             | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Farmer</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cocoa beans (4)       | 10%  | 
+| Pumpkin seeds (4)     | 10%  |  
+| Bread (8-16)          | 10%  | 
+| Apple (4-8)           | 10%  | 
+| Beetroot seeds (8-16) | 10%  |           
+| Melon seeds (4)       | 10%  | 
+| Cookie (8-16)         | 7.5% |
+| Pumpkin pie (4-8)     | 7.5% |
+| Honey bottle (1-4)    | 5%     |
+| Golden carrot (1-8)   | 5%     |
+| Cake                  | 5%     |
+| Beetroot soup         | 5%   |
+| Glistering melon slice (1-4) | 2.5%   |
+| Golden appple (1-4)    | 2%   |
+| Enchanted golden apple | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Fisher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Cooked salmon (8-16)      | 12.5%  | 
+| Cooked cod (8-16)         | 12.5%  |  
+| Ink sac (8-16)            | 12.5%  | 
+| Fishing rod               | 10%  | 
+| Glow ink sac (4-8)        | 10%  |           
+| Bucket of tropical fish   | 7.5% | 
+| Bucket of pufferfish      | 7.5% |
+| Prismarine shard (4-8)    | 7.5% |
+| Prismarine crystals (4-8) | 5%     |
+| Enchanted fishing rod     | 5%   |
+| Turtle scute (1-4)        | 5%     |
+| Sponge (4)                | 2.5%     |
+| Nautilus shell (1-4)      | 2%     |
+| Damaged trident           | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Fletcher</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Flint (4-8)			| 20% |
+| Firework rocket (8-16) | 15%  | 
+| Target (4)             | 10%  | 
+| Tipped arrows (8-16)  | 2.5% each type  | 
+| Enchanted crossbow     | 2.5% | 
+| Enchanted bow          | 2.5% |
+| Arrow of Luck (4)      | 0.5% |
+
+- Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
+</details>
+
+<details> 
+<summary>Leatherworker</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Rabbit hide (4-8)      | 12.5%  | 
+| Leather (4-8)         | 12.5%  |  
+| Item frame (4-8)            | 12.5%  |
+| Bundle      | 10%     | 
+| Enchanted leather armor   | 7.5% each piece | 
+| Cauldron | 7.5% |
+| Saddle    | 5% |
+| Leather horse armor | 5% |
+| Phantom membrane (1-4) | 2.5% |
+| Rabbit foot (1-4) | 2% |
+| Potion of luck           | 0.5%   |
+
+</details>
+
+<details> 
+<summary>Librarian</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Enchanted book   | 50%  | 
+| Book (4-8)        | 15%  |  
+| Name tag (1-4) | 15%  | 
+| Clock             | 5%  | 
+| Book and quill  | 5% |           
+| Music discs     | 0.5% each |
+| Music disc fragment      | 0.5% |
+
+- Music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box) Far, Mall, Mellohi, Precipice Relic, Strad, Stall, Wait, Ward
+- Rare music discs: Creator, Otherside, Pigstep
+</details>
+
+<details> 
+<summary>Mason</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Stone bricks (8-16) | 5% | 
+| Terracotta (8-16)      | 2.5%  | 
+| Smooth stone (8-16)  | 2.5%   |  
+| Smooth sandstone variants (8-16) | 2.5% each |
+| Polished stones (8-16) | 2.5% each | 
+| Deepslate variants (8-16)  | 2.5% each  | 
+| Tuff variants (8-16) | 2.5% each |
+| Nether brick variants (8-16) | 2.5% each |
+| Smooth basalt (8) | 2.5% |           
+| Calcite (8)     | 2.5%  | 
+| Blackstone (8)     | 2.5% |
+| Gilded blackstone (4) | 1.5% |
+| Quartz variants (8) | 2.5% each |
+| Polished basalt (8) | 2.5% |
+| Glazed terracotta (4) | 2.5% each color |
+| Purpur block (4) | 0.5% |
+| End stone (4) | 0.5% |
+
+- Smooth sandstone variants: smooth sandstone, smooth red sandstone
+- Polished stones: andesite, diorite, granite
+- Deepslate variants: polished, bricks, tiles
+- Tuff variants: bricks, polished
+- Nether brick varients: chiseled nether bricks, red nether bricks, nether bricks
+- Quartz variants: bricks, pillars
+</details>
+
+<details>
+<summary>Shepherd</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Wool (8-16)      | 7.5% each color | 
+| Common banner patterns | 2.5% each pattern |
+| Snout banner pattern | 2% |
+| Trial banner patterns | 1.5% each |
+| Goat horn           | 0.5%   |
+
+- Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
+- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Uncommon banner patterns: Creeper Charge, Snout 
+- Rare banner patterns: Flow, Guster, Skull Charge, Thing
+</details>
+
+<details> 
+<summary>Toolsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Enchanted iron tool      | 12.5% each | 
+| Enchanted gold tool | 7.5% each |           
+| Enchanted diamond tool   | 5% each | 
+| Netherite hoe          | 0.5%   |
+| Netherite upgrade smithing template  | 0.5%       |
+
+?? Beacon?
+
+</details>
+
+<details> 
+<summary>Unemployed villager</summary>
+
+| Gift            | Chance     |               
+|-----------------|------------|
+| Location-based gift     | 50%        | 
+| Mushroom stew          | 10%      | 
+| Beetroot soup  | 10%         |
+| Glass bottle    | 10%         |
+| Paper (1-4)			| 10%
+| Emerald    | 0.5%       |
+
+
+</details>
+
+<details> 
+<summary>Weaponsmith</summary>
+
+| Gift             | Chance     |               
+|------------------|------------|
+| Gunpowder     | 15% |         
+| Block of iron (1-4)   | 15%  | 
+| Enchanted iron axe        | 15%   |
+| Enchanted iron sword | 15% |
+| Enchanted shield | 7.5% |
+| Anvil | 7.5% |
+| Diamond axe | 5% |
+| Diamond sword | 5% |
+| Enchanted golden axe | 5% |
+| Enchanted golden sword | 5% |
+| Enchanted diamond axe | 2.5% |
+| Enchanted diamond sword | 2.5% |
+| Netherite upgrade smithing template | 0.5% |
+| Mace | 0.5% |
+
+
+</details>
+
+### Full list of gifts for 1.21-1.21.1
 <details> 
 <summary>Armorer</summary>
 
