@@ -318,7 +318,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 </details>
 
-### Full list of gifts for 1.21-1.21.1
+### 1.21-1.21.1 (last updated 2024-09-24)
 <details> 
 <summary>Armorer</summary>
 
@@ -570,7 +570,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 </details>
 
-## Full list of gifts for 1.20.5-1.20.6
+### 1.20.5-1.20.6 (last updated 2024-09-24)
 
 <details> 
 <summary>Armorer</summary>
@@ -808,8 +808,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 </details>
 
-## Full list of gifts for 1.20-1.20.4
-
+### 1.20-1.20.4 (last updated 2024-09-24)
 
 <details> 
 <summary>Armorer</summary>
@@ -1045,3 +1044,5 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Netherite upgrade smithing template | 0.5% |
 
 </details>
+
+### 1.19-1.19.4 coming soon
