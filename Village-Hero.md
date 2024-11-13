@@ -26,7 +26,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 ## Gift lists
 
-### 1.21.2-1.21.3 (in progress)
+### 1.21.2-1.21.3
 <details> 
 <summary>Armorer</summary>
 
@@ -40,24 +40,24 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Netherite upgrade smithing template    | 2%       |
 | Armor trim (uncommon) | 2% each |
 | Armor trim (rare) |  1% each |
-| Elytra OR Silence armor trim       | 0.5%       |
+| Rare gift       | 0.5%       |
 
 - Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
 - Rare armor trims: Eye, Spire, Vex, Ward
+- Rare gift options: elytra, silence armor trim
 </details>
 
 <details> 
 <summary>Baby</summary>
 
-| Gift            | Chance     |               
-|-----------------|------------|
-| Location-based gift | 50% |
-| Poppy    		 | 12.5%        | 
-| Dandelion       | 12.5%      | 
-| Stick  | 12.5%         |
-| Potato    | 12.5%         |
-| Totem of Undying     | 0.5%       |
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
 
+**Gift list - all biomes**
+- Poppy
+- Dandelion
+- Stick
+- Potato
+- Totem of undying (rare gift)
 
 </details>
 
@@ -89,8 +89,8 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Glow item frame (1-4) | 15%        |  
 | Spyglass              | 5%        |           
 | Lodestone (1-4)      | 5%        |
-| Surface exploration map      | 2% each        |
-| Ancient city map | 1.5% |
+| Exploration map      | 2% each        |
+| Ancient City map | 1.5% |
 | Recovery compass            | 0.5%       |
 
 - Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
@@ -116,7 +116,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Ghast tear (4)             | 2.5%   |
 | Breeze rod (2-4)           | 2.5%   |
 | Dragon breath (4)          | 2%   |
-| Ancient debris             | 0.5%   |
+| Ancient debris (1-4)            | 0.5%   |
 
 </details>
 
@@ -170,13 +170,14 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Flint (4-8)			| 20% |
-| Firework rocket (8-16) | 15%  | 
-| Target (4)             | 10%  | 
-| Tipped arrows (8-16)  | 2.5% each type  | 
+| Firework rocket (8-16) | 15%  |
+| Arrow (8-16)  | 15% |
+| Flint (4-8)			| 15% |
+| Target (1-4)             | 11.5%  | 
 | Enchanted crossbow     | 2.5% | 
 | Enchanted bow          | 2.5% |
-| Arrow of Luck (4)      | 0.5% |
+| Tipped arrows (4-8)  | 2% each type  | 
+| Arrow of Luck (8)      | 0.5% |
 
 - Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
 </details>
@@ -196,7 +197,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Leather horse armor | 5% |
 | Phantom membrane (1-4) | 2.5% |
 | Rabbit foot (1-4) | 2% |
-| Potion of luck           | 0.5%   |
+| Luck potion           | 0.5%   |
 
 </details>
 
@@ -206,46 +207,43 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Gift             | Chance     |               
 |------------------|------------|
 | Enchanted book   | 50%  | 
-| Book (4-8)        | 15%  |  
-| Name tag (1-4) | 15%  | 
+| Book (4-8)        | 11%  |  
+| Name tag (1-4) | 11%  | 
 | Clock             | 5%  | 
-| Book and quill  | 5% |           
-| Music discs     | 0.5% each |
-| Music disc fragment      | 0.5% |
+| Book and quill  | 5% |
+| Music disc fragment | 2.5% |           
+| Uncommon music discs     | 1% each |
+| Rare gift      | 0.5% |
 
-- Music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box) Far, Mall, Mellohi, Precipice Relic, Strad, Stall, Wait, Ward
-- Rare music discs: Creator, Otherside, Pigstep
+- Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Wait, Ward
+- Rare gift options: Creator, Otherside, Pigstep music discs
 </details>
 
 <details> 
 <summary>Mason</summary>
 
-| Gift             | Chance     |               
-|------------------|------------|
-| Stone bricks (8-16) | 5% | 
-| Terracotta (8-16)      | 2.5%  | 
-| Smooth stone (8-16)  | 2.5%   |  
-| Smooth sandstone variants (8-16) | 2.5% each |
-| Polished stones (8-16) | 2.5% each | 
-| Deepslate variants (8-16)  | 2.5% each  | 
-| Tuff variants (8-16) | 2.5% each |
-| Nether brick variants (8-16) | 2.5% each |
-| Smooth basalt (8) | 2.5% |           
-| Calcite (8)     | 2.5%  | 
-| Blackstone (8)     | 2.5% |
-| Gilded blackstone (4) | 1.5% |
-| Quartz variants (8) | 2.5% each |
-| Polished basalt (8) | 2.5% |
-| Glazed terracotta (4) | 2.5% each color |
-| Purpur block (4) | 0.5% |
-| End stone (4) | 0.5% |
+| Gift | Chance |
+| ---- | ---- |
+| Chiseled stone bricks | 4% |
+| Chiseled deepslate | 4% |
+| Chiseled red sandstone | 4% |
+| Chiseled sandstone | 4% |
+| Dripstone | 4% |
+| Chiseled nether bricks | 3% |
+| Chiseled polished blackstone | 3% |
+| Chiseled tuff | 3% |
+| Chiseled tuff bricks | 3% |
+| Smooth red sandstone | 3% |
+| Smooth sandstone | 3% |
+| Polished basalt | 3% |
+| Smooth basalt | 3% |
+| Calcite | 3% |
+| Glazed terracotta | 3% each |
+| Gilded blackstone | 2.5% |
+| Rare gift | 0.5% |
 
-- Smooth sandstone variants: smooth sandstone, smooth red sandstone
-- Polished stones: andesite, diorite, granite
-- Deepslate variants: polished, bricks, tiles
-- Tuff variants: bricks, polished
-- Nether brick varients: chiseled nether bricks, red nether bricks, nether bricks
-- Quartz variants: bricks, pillars
+- All blocks are stacks of eight
+- Rare gift options: Purpur block, end stone
 </details>
 
 <details>
@@ -253,16 +251,16 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Wool (8-16)      | 7.5% each color | 
-| Common banner patterns | 2.5% each pattern |
-| Snout banner pattern | 2% |
-| Trial banner patterns | 1.5% each |
-| Goat horn           | 0.5%   |
+| Dyed wool (8-16)      | 7% each color | 
+| Goat horn           | 4.5%   |
+| Common banner pattern | 4% each pattern |
+| Uncommon banner pattern | 1% each pattern |
+| Rare gift | 0.5% |
 
 - Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
 - Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
 - Uncommon banner patterns: Creeper Charge, Snout 
-- Rare banner patterns: Flow, Guster, Skull Charge, Thing
+- Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
 </details>
 
 <details> 
@@ -270,28 +268,28 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Enchanted iron tool      | 12.5% each | 
+| Enchanted iron tool      | 10% each |
+| Iron block (1-4) | 10% | 
 | Enchanted gold tool | 7.5% each |           
-| Enchanted diamond tool   | 5% each | 
-| Netherite hoe          | 0.5%   |
-| Netherite upgrade smithing template  | 0.5%       |
+| Enchanted diamond tool   | 4% each | 
+| Netherite upgrade   | 4.5%       |
+| Rare gift          | 0.5%   |
 
-?? Beacon?
+- Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
 
 </details>
 
 <details> 
 <summary>Unemployed villager</summary>
 
-| Gift            | Chance     |               
-|-----------------|------------|
-| Location-based gift     | 50%        | 
-| Mushroom stew          | 10%      | 
-| Beetroot soup  | 10%         |
-| Glass bottle    | 10%         |
-| Paper (1-4)			| 10%
-| Emerald    | 0.5%       |
+The chance of receiving a specific gift changes depending on the biome because some biomes have more location-based gift options than others. 
 
+**Gift list - all biomes**
+- Mushroom stew
+- Beetroot soup
+- Glass bottle
+- Piece of paper
+- Emerald (rare gift)
 
 </details>
 
@@ -304,15 +302,15 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 | Block of iron (1-4)   | 15%  | 
 | Enchanted iron axe        | 15%   |
 | Enchanted iron sword | 15% |
-| Enchanted shield | 7.5% |
-| Anvil | 7.5% |
+| Anvil | 7% |
+| Enchanted shield | 5% |
 | Diamond axe | 5% |
 | Diamond sword | 5% |
 | Enchanted golden axe | 5% |
 | Enchanted golden sword | 5% |
 | Enchanted diamond axe | 2.5% |
 | Enchanted diamond sword | 2.5% |
-| Netherite upgrade smithing template | 0.5% |
+| Netherite upgrade smithing template | 2.5% |
 | Mace | 0.5% |
 
 
