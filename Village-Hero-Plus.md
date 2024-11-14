@@ -316,6 +316,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 
 </details>
 
+---
+
 ### 1.21-1.21.1 (last updated 2024-09-24)
 <details> 
 <summary>Armorer</summary>
@@ -568,6 +570,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 
 </details>
 
+---
+
 ### 1.20.5-1.20.6 (last updated 2024-09-24)
 
 <details> 
@@ -781,7 +785,7 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Enchanted gold tool | 7.5% each |           
 | Enchanted diamond tool   | 5% each | 
 | Netherite hoe          | 0.5%   |
-| Netherite upgrade smithing template                        | 0.5%       |
+| Netherite upgrade smithing template | 0.5%       |
 
 </details>
 
@@ -805,6 +809,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Netherite upgrade smithing template | 0.5% |
 
 </details>
+
+---
 
 ### 1.20-1.20.4 (last updated 2024-09-24)
 
@@ -1042,6 +1048,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Netherite upgrade smithing template | 0.5% |
 
 </details>
+
+---
 
 ### 1.19-1.19.4
 
