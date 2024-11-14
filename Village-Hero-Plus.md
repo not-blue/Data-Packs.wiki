@@ -27,6 +27,7 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 ## Gift lists
 
 ### 1.21.2-1.21.3
+_Last updated November 13, 2024._
 <details> 
 <summary>Armorer</summary>
 
@@ -318,7 +319,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 
 ---
 
-### 1.21-1.21.1 (last updated 2024-09-24)
+### 1.21-1.21.1
+_Last updated Sept. 24, 2024._
 <details> 
 <summary>Armorer</summary>
 
@@ -572,7 +574,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 
 ---
 
-### 1.20.5-1.20.6 (last updated 2024-09-24)
+### 1.20.5-1.20.6 
+_Last updated Sept. 24, 2024._
 
 <details> 
 <summary>Armorer</summary>
@@ -812,7 +815,8 @@ The chance of receiving a specific gift changes depending on the biome because s
 
 ---
 
-### 1.20-1.20.4 (last updated 2024-09-24)
+### 1.20-1.20.4 
+_Last updated Sept. 24, 2024._
 
 <details> 
 <summary>Armorer</summary>
