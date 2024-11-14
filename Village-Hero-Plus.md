@@ -320,22 +320,25 @@ The chance of receiving a specific gift changes depending on the biome because s
 ---
 
 ### 1.21-1.21.1
-_Last updated Sept. 24, 2024._
+_Last updated November 13, 2024._
 <details> 
 <summary>Armorer</summary>
 
 | Gift                | Chance                |               
 |---------------------|-----------------------|
-| Enchanted chainmail armor     | 10% each piece       | 
+| Enchanted chainmail armor     | 7.5% each piece       | 
 | Block of iron (1-4)            | 7.5%        |           
-| Anvil                          | 7.5%        |
+| Anvil                          | 5%        |
 | Enchanted diamond armor       | 5% each piece         |
 | Wolf armor       | 5%         |
-| Netherite upgrade smithing template              | 1.5%       |
-| Armor trim | 0.5% each |
-| Elytra                         | 0.5%       |
+| Netherite upgrade smithing template    | 2%       |
+| Armor trim (uncommon) | 2% each |
+| Armor trim (rare) |  1% each |
+| Rare gift       | 0.5%       |
 
-- Armor trims: Sentry, vex, wild, coast, dune, wayfinder, raiser, shaper, host, ward, silence, tide, snout, rib, eye, spire, flow, bolt
+- Uncommon armor trims: Sentry, Wild, Coast, Dune, Wayfinder, Raiser, Shaper, Host, Tide, Snout, Rib, Flow, Bolt
+- Rare armor trims: Eye, Spire, Vex, Ward
+- Rare gift options: elytra, silence armor trim
 </details>
 
 <details> 
@@ -343,10 +346,12 @@ _Last updated Sept. 24, 2024._
 
 | Gift            | Chance     |               
 |-----------------|------------|
-| Rabbit stew     | 15%        | 
-| Cooked meats (4-8)          | 15% each type      | 
-| Sweet berries (1-4)  | 5%         |
-| Rabbit hide (1-4)    | 5%         |
+| Cooked meats (4-8)          | 12.5% each type      |
+| Rabbit stew     | 10%        | 
+| Feathers (4-8) | 10% | 
+| Sweet berries (1-4)  | 7.5%         |
+| Rabbit hide (1-4)    | 7.5%         |
+| Bone block (1-4) | 2% |
 | Luck potion     | 0.5%       |
 
 - Cooked meats: steak, chicken, mutton, porkchop, rabbit
@@ -363,11 +368,12 @@ _Last updated Sept. 24, 2024._
 | Item frame (1-4)      | 20%        |  
 | Glow item frame (1-4) | 15%        |  
 | Spyglass              | 5%        |           
-| Recovery compass      | 5%        |
-| Exploration map      | 2.5%        |
-| Lodestone             | 0.5%       |
+| Lodestone (1-4)      | 5%        |
+| Exploration map      | 2% each        |
+| Ancient City map | 1.5% |
+| Recovery compass            | 0.5%       |
 
-- Exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
+- Surface exploration maps: Swamp hut, trail ruins, desert pyramids, jungle temples
 
 </details>
 
@@ -387,10 +393,10 @@ _Last updated Sept. 24, 2024._
 | Phantom membrane (1-4)     | 5%     |
 | Redstone block (4-8)       | 5%     |
 | Blaze rod (2-4)            | 2.5%   |
-| Dragon breath (4)          | 2.5%   |
 | Ghast tear (4)             | 2.5%   |
-| Breeze rod (2-4)             | 2.5%   |
-| Ancient debris             | 0.5%   |
+| Breeze rod (2-4)           | 2.5%   |
+| Dragon breath (4)          | 2%   |
+| Ancient debris (1-4)            | 0.5%   |
 
 </details>
 
@@ -412,7 +418,7 @@ _Last updated Sept. 24, 2024._
 | Cake                  | 5%     |
 | Beetroot soup         | 5%   |
 | Glistering melon slice (1-4) | 2.5%   |
-| Golden appple (1-4)    | 2.5%   |
+| Golden appple (1-4)    | 2%   |
 | Enchanted golden apple | 0.5%   |
 
 </details>
@@ -430,11 +436,11 @@ _Last updated Sept. 24, 2024._
 | Bucket of tropical fish   | 7.5% | 
 | Bucket of pufferfish      | 7.5% |
 | Prismarine shard (4-8)    | 7.5% |
-| Nautilus shell (1-4)      | 5%     |
 | Prismarine crystals (4-8) | 5%     |
 | Enchanted fishing rod     | 5%   |
+| Turtle scute (1-4)        | 5%     |
 | Sponge (4)                | 2.5%     |
-| Turtle scute (1-4)               | 2.5%     |
+| Nautilus shell (1-4)      | 2%     |
 | Damaged trident           | 0.5%   |
 
 </details>
@@ -444,16 +450,16 @@ _Last updated Sept. 24, 2024._
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Firework rocket (8-16) | 5%  | 
-| Target (4)             | 5%  | 
-| Old tipped arrows (8-16)  | 5% each type  |
-| New tipped arrows (8-16)  | 2.5% each type  | 
+| Firework rocket (8-16) | 15%  |
+| Arrow (8-16)  | 15% |
+| Flint (4-8)			| 15% |
+| Target (1-4)             | 11.5%  | 
 | Enchanted crossbow     | 2.5% | 
 | Enchanted bow          | 2.5% |
-| Arrow of Luck (4)      | 0.5% |
+| Tipped arrows (4-8)  | 2% each type  | 
+| Arrow of Luck (8)      | 0.5% |
 
-- Old tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing or weakness
-- New tipped arrow types: oozing, infestation, weaving, wind charged
+- Tipped arrow types: fire resistance, harming, healing, invisibility, leaping, night vision, poison, regeneration, slow falling, slowness, strength, swiftness, Turtle Master, water breathing, weakness, oozing, infestation, weaving, wind charged
 </details>
 
 <details> 
@@ -461,15 +467,17 @@ _Last updated Sept. 24, 2024._
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Rabbit hide (4-8)      | 15%  | 
-| Leather (4-8)         | 15%  |  
-| Item frame (4-8)            | 10%  | 
-| Enchanted leather armor   | 10% each piece | 
+| Rabbit hide (4-8)      | 12.5%  | 
+| Leather (4-8)         | 12.5%  |  
+| Item frame (4-8)            | 12.5%  |
+| Bundle      | 10%     | 
+| Enchanted leather armor   | 7.5% each piece | 
+| Cauldron | 7.5% |
 | Saddle    | 5% |
-| Bundle      | 5%     |
 | Leather horse armor | 5% |
-| Rabbit foot (1-4) | 5% |
-| Potion of luck           | 0.5%   |
+| Phantom membrane (1-4) | 2.5% |
+| Rabbit foot (1-4) | 2% |
+| Luck potion           | 0.5%   |
 
 </details>
 
@@ -479,45 +487,43 @@ _Last updated Sept. 24, 2024._
 | Gift             | Chance     |               
 |------------------|------------|
 | Enchanted book   | 50%  | 
-| Book (4-8)        | 15%  |  
-| Name tag (1-4) | 15%  | 
+| Book (4-8)        | 11%  |  
+| Name tag (1-4) | 11%  | 
 | Clock             | 5%  | 
-| Book and quill  | 5% |           
-| Music discs     | 0.5% each |
-| Music disc fragment      | 0.5% |
+| Book and quill  | 5% |
+| Music disc fragment | 2.5% |           
+| Uncommon music discs     | 1% each |
+| Rare gift      | 0.5% |
 
-- Music discs: Blocks, cat, chirp, far, mall, mellohi, otherside, relic, strad, wait, ward, stall, pigstep, 11, 13, 5, Creator, Creator (Music Box), Precipice
+- Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Wait, Ward
+- Rare gift options: Creator, Otherside, Pigstep music discs
 </details>
 
 <details> 
 <summary>Mason</summary>
 
-| Gift             | Chance     |               
-|------------------|------------|
-| Stone bricks (8-16) | 5% | 
-| Terracotta (8-16)      | 2.5%  | 
-| Smooth stone (8-16)  | 2.5%   |  
-| Smooth sandstone variants (8-16) | 2.5% each |
-| Polished stones (8-16) | 2.5% each | 
-| Deepslate variants (8-16)  | 2.5% each  | 
-| Tuff variants (8-16) | 2.5% each |
-| Nether brick variants (8-16) | 2.5% each |
-| Smooth basalt (8) | 2.5% |           
-| Calcite (8)     | 2.5%  | 
-| Blackstone (8)     | 2.5% |
-| Gilded blackstone (4) | 1.5% |
-| Quartz variants (8) | 2.5% each |
-| Polished basalt (8) | 2.5% |
-| Glazed terracotta (4) | 2.5% each color |
-| Purpur block (4) | 0.5% |
-| End stone (4) | 0.5% |
+| Gift | Chance |
+| ---- | ---- |
+| Chiseled stone bricks | 4% |
+| Chiseled deepslate | 4% |
+| Chiseled red sandstone | 4% |
+| Chiseled sandstone | 4% |
+| Dripstone | 4% |
+| Chiseled nether bricks | 3% |
+| Chiseled polished blackstone | 3% |
+| Chiseled tuff | 3% |
+| Chiseled tuff bricks | 3% |
+| Smooth red sandstone | 3% |
+| Smooth sandstone | 3% |
+| Polished basalt | 3% |
+| Smooth basalt | 3% |
+| Calcite | 3% |
+| Glazed terracotta | 3% each |
+| Gilded blackstone | 2.5% |
+| Rare gift | 0.5% |
 
-- Smooth sandstone variants: smooth sandstone, smooth red sandstone
-- Polished stones: andesite, diorite, granite
-- Deepslate variants: polished, bricks, tiles
-- Tuff variants: bricks, polished
-- Nether brick varients: chiseled nether bricks, red nether bricks, nether bricks
-- Quartz variants: bricks, pillars
+- All blocks are stacks of eight
+- Rare gift options: Purpur block, end stone
 </details>
 
 <details>
@@ -525,15 +531,16 @@ _Last updated Sept. 24, 2024._
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Wool (8-16)      | 7.5% each color | 
-| Common banner patterns | 2.5% each pattern |
-| Snout banner pattern | 2% |
-| Trial banner patterns | 1.5% each |
-| Goat horn           | 0.5%   |
+| Dyed wool (8-16)      | 7% each color | 
+| Goat horn           | 4.5%   |
+| Common banner pattern | 4% each pattern |
+| Uncommon banner pattern | 1% each pattern |
+| Rare gift | 0.5% |
 
 - Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
-- Common banner patterns: creeper, flower, globe, mojang, skull
-- Trial banner patterns: guster, flow
+- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Uncommon banner patterns: Creeper Charge, Snout 
+- Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
 </details>
 
 <details> 
@@ -541,14 +548,16 @@ _Last updated Sept. 24, 2024._
 
 | Gift             | Chance     |               
 |------------------|------------|
-| Enchanted iron tool      | 12.5% each | 
+| Enchanted iron tool      | 10% each |
+| Iron block (1-4) | 10% | 
 | Enchanted gold tool | 7.5% each |           
-| Enchanted diamond tool   | 5% each | 
-| Netherite hoe          | 0.5%   |
-| Netherite upgrade smithing template  | 0.5%       |
+| Enchanted diamond tool   | 4% each | 
+| Netherite upgrade   | 4.5%       |
+| Rare gift          | 0.5%   |
+
+- Rare gift options: netherite hoe, netherite shovel, netherite axe, netherite pick, beacon
 
 </details>
-
 <details> 
 <summary>Weaponsmith</summary>
 
@@ -558,15 +567,15 @@ _Last updated Sept. 24, 2024._
 | Block of iron (1-4)   | 15%  | 
 | Enchanted iron axe        | 15%   |
 | Enchanted iron sword | 15% |
-| Enchanted shield | 7.5% |
-| Anvil | 7.5% |
+| Anvil | 7% |
+| Enchanted shield | 5% |
 | Diamond axe | 5% |
 | Diamond sword | 5% |
 | Enchanted golden axe | 5% |
 | Enchanted golden sword | 5% |
 | Enchanted diamond axe | 2.5% |
 | Enchanted diamond sword | 2.5% |
-| Netherite upgrade smithing template | 0.5% |
+| Netherite upgrade smithing template | 2.5% |
 | Mace | 0.5% |
 
 
