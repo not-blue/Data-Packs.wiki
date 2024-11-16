@@ -320,7 +320,7 @@ The chance of receiving a specific gift changes depending on the biome because s
 ---
 
 ### 1.21-1.21.1
-_Last updated November 13, 2024._
+_Last updated November 16, 2024._
 <details> 
 <summary>Armorer</summary>
 
@@ -532,13 +532,13 @@ _Last updated November 13, 2024._
 | Gift             | Chance     |               
 |------------------|------------|
 | Dyed wool (8-16)      | 7% each color | 
+| Common banner pattern | 7% each pattern |
 | Goat horn           | 4.5%   |
-| Common banner pattern | 4% each pattern |
-| Uncommon banner pattern | 1% each pattern |
+| Uncommon banner pattern | 2% each pattern |
 | Rare gift | 0.5% |
 
 - Wool colors: red, orange, yellow, lime, green, cyan, light blue, blue, purple, magenta, pink
-- Common banner patterns: Bordure Indented, Field Masoned, Flower Charge, Globe 
+- Common banner patterns: Flower Charge, Globe 
 - Uncommon banner patterns: Creeper Charge, Snout 
 - Rare gift options: Flow, Guster, Skull Charge, Thing banner patterns
 </details>
