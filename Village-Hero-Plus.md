@@ -1305,13 +1305,12 @@ _Updated November 13, 2024._
 
 </details>
 
-## Location-based gifts
+## Location-based gifts (in progress!)
 
 ### Badlands
 
-<summary>Included biome(s)</summary>
-
 <details>
+<summary>Included biome(s)</summary>
 
 | Biome | Source |
 |---|---|
@@ -1320,7 +1319,6 @@ _Updated November 13, 2024._
 | Eroded badlands | vanilla Minecraft |
 | Shrubland | Terralith |
 | Hot shrubland | Terralith |
-| Lush desert  | Terralith |
 | Savanna badlands | Terralith |
 | Savanna slopes | Terralith |
 | White mesa | Terralith |
@@ -1328,37 +1326,41 @@ _Updated November 13, 2024._
 | Bryce canyon | Terralith |
 | Painted mountains  | Terralith |
 | Red oasis | Terralith |
-</details>
 
-<summary>Baby villager</summary>
+</details>
 <details>
+<summary>Baby villager</summary>
+
 - Dead bush
 - Cactus
 - Carrot
 - Clay ball
 - Gold nugget
-</details>
 
-<summary>Unemployed villager gifts</summary>
+</details>
 <details>
+<summary>Unemployed villager gifts</summary>
+
 - Red sand
 - Bone block
 - Dead bush
 - Terracotta
 - Gold ore
+
 </details>
 
 ### Beach
-
-<summary>Included biome(s)</summary>
 <details>
+<summary>Included biome(s)</summary>
+
 | Biome | Source |
 |---|---|
 | Beach | vanilla Minecraft |
-</details>
 
-<summary>Baby villager</summary>
+</details>
 <details>
+<summary>Baby villager</summary>
+
 - Nautilus shell
 - Turtle scute
 - Kelp
@@ -1366,25 +1368,27 @@ _Updated November 13, 2024._
 - Seagrass
 - Prismarine crystals
 - Prismarine shard
+
 </details>
 
-<summary>Unemployed villager</summary>
 <details>
+<summary>Unemployed villager</summary>
+
 - Nautilus shell
 - Turtle scute
 - Glass bottle
 - Sand
 - Prismarine crystals
 - Prismarine shard
+
 </details>
 
 ### Cherry
-
-<summary>Included biome(s)</summary>
 <details>
+<summary>Included biome(s)</summary>
 
 | Biome | Source |
-| --- | --- |
+|---|---|
 | Cherry grove | vanilla Minecraft |
 | Sakura grove | Terralith |
 | Sakura valley | Terralith |
@@ -1392,3 +1396,101 @@ _Updated November 13, 2024._
 | Cherry blossom grove | Biomes O Plenty |
 
 </details>
+<details>
+<summary>Baby villager</summary>
+
+- Pink petals
+- Wheat seeds
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Cherry sapling
+- Grass block
+
+</details>
+
+### Dark forest
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Dark forest | vanilla Minecraft |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Lily of the valley
+- Red mushroom
+- Brown mushroom
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Brown mushroom block
+- Red mushroom block
+- Mushroom stem
+- Dark oak sapling
+- Birch sapling
+- Oak sapling
+- Rose bush
+- Peony
+- Lilac
+
+</details>
+
+### Desert
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Desert | vanilla Minecraft |
+| Dryland | Biomes O' Plenty |
+| Lush desert | Biomes O' Plenty |
+| Desert oasis | Terralith |
+| Desert spires  | Terralith |
+| Lush desert | Terralith |
+| Sandstone valley | Terralith |
+| Anicent sands | Terralith |
+| Desert canyon | Terralith |
+| Shrubland | Cliff Under a Tree |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Dead bush
+- Cactus
+- Carrot
+- Clay ball
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Sand
+- Bone block
+- Cactus
+- Dead bush
+- Rabbit meat
+- Rabbit foot
+- Rabbit hide
+
+</details>
+
+### The End
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+
+</summary>
