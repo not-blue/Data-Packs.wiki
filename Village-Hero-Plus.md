@@ -1393,7 +1393,6 @@ _Updated November 13, 2024._
 | Sakura grove | Terralith |
 | Sakura valley | Terralith |
 | Snowy cherry grove | Terralith |
-| Cherry blossom grove | Biomes O Plenty |
 
 </details>
 <details>
