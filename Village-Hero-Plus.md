@@ -1304,3 +1304,80 @@ _Updated November 13, 2024._
 | Netherite ingot | 0.5% |
 
 </details>
+
+## Location-based gifts
+
+### Badlands
+<summary>Included biome(s)</summary>
+<details>
+| Biome | Source |
+| --- | --- |
+| Badlands | vanilla Minecraft |
+| Wooded badlands | vanilla Minecraft |
+| Eroded badlands | vanilla Minecraft |
+| Shrubland | Terralith |
+| Hot shrubland | Terralith |
+| Lush desert  | Terralith |
+| Savanna badlands | Terralith |
+| Savanna slopes | Terralith |
+| White mesa | Terralith |
+| Ancient sands | Terralith |
+| Bryce canyon | Terralith |
+| Painted mountains  | Terralith |
+| Red oasis | Terralith |
+</details>
+<summary>Baby villager</summary>
+<details>
+- Dead bush
+- Cactus
+- Carrot
+- Clay ball
+- Gold nugget
+</details>
+<summary>Unemployed villager gifts</summary>
+<details>
+- Red sand
+- Bone block
+- Dead bush
+- Terracotta
+- Gold ore
+</details>
+
+### Beach
+<summary>Included biome(s)</summary>
+<details>
+| Biome | Source |
+|---|---|
+| Beach | vanilla Minecraft |
+</details>
+<summary>Baby villager</summary>
+<details>
+- Nautilus shell
+- Turtle scute
+- Kelp
+- Glass bottle
+- Seagrass
+- Prismarine crystals
+- Prismarine shard
+</details>
+<summary>Unemployed villager</summary>
+<details>
+- Nautilus shell
+- Turtle scute
+- Glass bottle
+- Sand
+- Prismarine crystals
+- Prismarine shard
+</details>
+
+### Cherry
+<summary>Included biome(s)</summary>
+<details>
+| Biome | Source |
+| --- | --- |
+| Cherry grove | vanilla Minecraft |
+| Sakura grove | Terralith |
+| Sakura valley | Terralith |
+| Snowy cherry grove | Terralith |
+| Cherry blossom grove | Biomes O Plenty |
+</details>
