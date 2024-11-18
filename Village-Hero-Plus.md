@@ -1308,10 +1308,13 @@ _Updated November 13, 2024._
 ## Location-based gifts
 
 ### Badlands
+
 <summary>Included biome(s)</summary>
+
 <details>
+
 | Biome | Source |
-| --- | --- |
+|---|---|
 | Badlands | vanilla Minecraft |
 | Wooded badlands | vanilla Minecraft |
 | Eroded badlands | vanilla Minecraft |
@@ -1326,6 +1329,7 @@ _Updated November 13, 2024._
 | Painted mountains  | Terralith |
 | Red oasis | Terralith |
 </details>
+
 <summary>Baby villager</summary>
 <details>
 - Dead bush
@@ -1334,6 +1338,7 @@ _Updated November 13, 2024._
 - Clay ball
 - Gold nugget
 </details>
+
 <summary>Unemployed villager gifts</summary>
 <details>
 - Red sand
@@ -1344,12 +1349,14 @@ _Updated November 13, 2024._
 </details>
 
 ### Beach
+
 <summary>Included biome(s)</summary>
 <details>
 | Biome | Source |
 |---|---|
 | Beach | vanilla Minecraft |
 </details>
+
 <summary>Baby villager</summary>
 <details>
 - Nautilus shell
@@ -1360,6 +1367,7 @@ _Updated November 13, 2024._
 - Prismarine crystals
 - Prismarine shard
 </details>
+
 <summary>Unemployed villager</summary>
 <details>
 - Nautilus shell
@@ -1371,8 +1379,10 @@ _Updated November 13, 2024._
 </details>
 
 ### Cherry
+
 <summary>Included biome(s)</summary>
 <details>
+
 | Biome | Source |
 | --- | --- |
 | Cherry grove | vanilla Minecraft |
@@ -1380,4 +1390,5 @@ _Updated November 13, 2024._
 | Sakura valley | Terralith |
 | Snowy cherry grove | Terralith |
 | Cherry blossom grove | Biomes O Plenty |
+
 </details>
