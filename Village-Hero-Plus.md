@@ -1,4 +1,4 @@
-<img src="https://github.com/not-blue/village-hero-plus/blob/main/pack.png" alt="Village Hero+ pack icon" align="right" width="200" height="200" />Village Hero+ aims to make villagers show their appreciation a bit more when you defeat a raid by updating the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a goat horn, block of ancient debris, netherite smithing template, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts! 
+<img src="https://github.com/not-blue/village-hero-plus/blob/main/pack.png" alt="Village Hero+ pack icon" align="right" width="200" height="200" />Village Hero+ aims to make villagers show their appreciation a bit more when you defeat a raid by updating the villager gift loot tables. Each profession has a roughly 0.5% chance of dropping a rare item, such as a block of ancient debris, enchanted golden apple or even a luck potion--which you can use for a chance at more gifts! 
 
 Some notes: 
 
@@ -1306,7 +1306,7 @@ _Updated November 13, 2024._
 </details>
 
 ## Location-based gifts (in progress!)
-
+_Last updated Nov. 20, 2024._
 ### Badlands
 
 <details>
@@ -1317,15 +1317,13 @@ _Updated November 13, 2024._
 | Badlands | vanilla Minecraft |
 | Wooded badlands | vanilla Minecraft |
 | Eroded badlands | vanilla Minecraft |
-| Shrubland | Terralith |
 | Hot shrubland | Terralith |
-| Savanna badlands | Terralith |
-| Savanna slopes | Terralith |
 | White mesa | Terralith |
 | Ancient sands | Terralith |
 | Bryce canyon | Terralith |
 | Painted mountains  | Terralith |
 | Red oasis | Terralith |
+| Badlands desert | William Wythers' Expanded Ecosphere |
 
 </details>
 <details>
@@ -1356,6 +1354,8 @@ _Updated November 13, 2024._
 | Biome | Source |
 |---|---|
 | Beach | vanilla Minecraft |
+| Stony shore | vanilla Minecraft |
+| Gravel beach | Terralith |
 
 </details>
 <details>
@@ -1457,7 +1457,7 @@ _Updated November 13, 2024._
 | Desert spires  | Terralith |
 | Lush desert | Terralith |
 | Sandstone valley | Terralith |
-| Anicent sands | Terralith |
+| Ancient sands | Terralith |
 | Desert canyon | Terralith |
 | Shrubland | Cliff Under a Tree |
 
