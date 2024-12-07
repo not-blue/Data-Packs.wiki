@@ -3,13 +3,14 @@
 Some notes: 
 
 - Bundles must be enabled if you're using Minecraft 1.21.1 or older, as they are part of the leatherworker's loot table.
+- There is a 0.5% chance that a villager will give you a rare gift. For villagers that offer multiple rare gifts, like the armorer, there is a 0.5% chance that you will receive one of the gifts. For example, the armorer's rare gifts are an elytra or Silence armor trim; you have a 0.5% chance of receiving one of those two, but only a 0.25% chance of receiving an elytra.
 - The rare gifts from the butcher and leatherworker are luck potions, and the fletcher has a chance of giving arrows of luck. With this data pack, luck increases the chance of bonus rolls for additional gifts while a user has the Hero of the Village status.
 - Nitwits will still give you seeds, and pre-1.21.2, baby villagers will still give you poppies.
 
 ## Guidelines for gifts
 
-I am always happy to receive suggestions for gifts! Here are the rough guidelines I use* to determine whether a gift should be included in the loot table, as well as the chance a player will receive it:
-- Block should be obtainable in survival. I'm on the fence about reinforced deepslate because it can't be mined.
+I am always happy to receive suggestions for gifts! Here are the rough guidelines I use to determine whether a gift should be included in the loot table, as well as the chance a player will receive it:
+- Block or item should be obtainable in survival. Right now, luck potions and arrows of luck are the exceptions. I'm on the fence about reinforced deepslate because it can't be mined. 
 - Finished products are preferred over "raw" states, e.g. cooked meats, polished block variants.
 - Avoid duplicating gifts among villagers, with a few exceptions.
 - No booby traps (e.g. infested blocks) -- the villagers are grateful you saved them!
@@ -20,7 +21,8 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
   - Usefulness 
   - Rarity in actual gameplay (rarer items have a lower chance of dropping)
   - Official Minecraft rarity 
-- There is a 0.5% chance that a villager will give you a rare gift. For villagers that offer multiple rare gifts, like the armorer, there is a 0.5% chance that you will receive one of the gifts. For example, the armorer's rare gifts are an elytra or Silence armor trim; you have a 0.5% chance of receiving one of those two, but only a 0.25% chance of receiving an elytra.
+  - Stack size (items that stack are generally preferred over those that don't)
+
 
 *These guidelines are not hard and fast rules.
 
