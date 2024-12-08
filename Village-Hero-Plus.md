@@ -28,8 +28,8 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
 
 ## Gift lists
 
-### 1.21.2-1.21.3
-_Last updated November 13, 2024._
+### 1.21.2-1.21.4
+_Last updated December 7, 2024._
 <details> 
 <summary>Armorer</summary>
 
@@ -139,9 +139,9 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Honey bottle (1-4)    | 5%     |
 | Golden carrot (1-8)   | 5%     |
 | Cake                  | 5%     |
-| Beetroot soup         | 5%   |
+| Honeycomb         | 5%   |
 | Glistering melon slice (1-4) | 2.5%   |
-| Golden appple (1-4)    | 2%   |
+| Golden apple (1-4)    | 2%   |
 | Enchanted golden apple | 0.5%   |
 
 </details>
@@ -218,6 +218,7 @@ The chance of receiving a specific gift changes depending on the biome because s
 | Uncommon music discs     | 1% each |
 | Rare gift      | 0.5% |
 
+- Enchanted books come in three types: mending book, low-level randomly enchanted book and high-level randomly enchanted book
 - Uncommon music discs: 11, 13, Blocks, Cat, Chirp, Creator (Music Box), Far, Mall, Mellohi, Precipice, Relic, Strad, Stall, Wait, Ward
 - Rare gift options: Creator, Otherside, Pigstep music discs
 </details>
@@ -418,9 +419,9 @@ _Last updated November 16, 2024._
 | Honey bottle (1-4)    | 5%     |
 | Golden carrot (1-8)   | 5%     |
 | Cake                  | 5%     |
-| Beetroot soup         | 5%   |
+| Beetroot Soup         | 5%   |
 | Glistering melon slice (1-4) | 2.5%   |
-| Golden appple (1-4)    | 2%   |
+| Golden apple (1-4)    | 2%   |
 | Enchanted golden apple | 0.5%   |
 
 </details>
