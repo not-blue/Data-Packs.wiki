@@ -5,11 +5,7 @@ Some notes:
 - Bundles must be enabled if you're using Minecraft 1.21.1 or older, as they are part of the leatherworker's loot table.
 - There is a 0.5% chance that a villager will give you a rare gift. For villagers that offer multiple rare gifts, like the armorer, there is a 0.5% chance that you will receive one of the gifts. For example, the armorer's rare gifts are an elytra or Silence armor trim; you have a 0.5% chance of receiving one of those two, but only a 0.25% chance of receiving an elytra.
 - The rare gifts from the butcher and leatherworker are luck potions, and the fletcher has a chance of giving arrows of luck. With this data pack, luck increases the chance of bonus rolls for additional gifts while a user has the Hero of the Village status.
-- The versions for 1.21.2+ include location-based loot tables for unemployed and baby villagers.
-  - Limited support for location-based gifts from villagers in non-vanilla biomes like those from Terralith, William Wythers Expanded Ecosphere and Cliff Under a Tree is included in the pack.
-  - Gifts are limited to items available in vanilla. 
-- In 1.19-1.21.1, baby villagers will give poppies.
-- Nitwits still give seeds.
+- Nitwits will still give you seeds, and pre-1.21.2, baby villagers will still give you poppies.
 
 ## Guidelines for gifts
 
@@ -26,6 +22,9 @@ I am always happy to receive suggestions for gifts! Here are the rough guideline
   - Rarity in actual gameplay (rarer items have a lower chance of dropping)
   - Official Minecraft rarity 
   - Stack size (items that stack are generally preferred over those that don't)
+
+
+*These guidelines are not hard and fast rules.
 
 ## Gift lists
 
@@ -1308,3 +1307,192 @@ _Updated November 13, 2024._
 | Netherite ingot | 0.5% |
 
 </details>
+
+## Location-based gifts (in progress!)
+_Last updated Nov. 20, 2024._
+### Badlands
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Badlands | vanilla Minecraft |
+| Wooded badlands | vanilla Minecraft |
+| Eroded badlands | vanilla Minecraft |
+| Hot shrubland | Terralith |
+| White mesa | Terralith |
+| Ancient sands | Terralith |
+| Bryce canyon | Terralith |
+| Painted mountains  | Terralith |
+| Red oasis | Terralith |
+| Badlands desert | William Wythers' Expanded Ecosphere |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Dead bush
+- Cactus
+- Carrot
+- Clay ball
+- Gold nugget
+
+</details>
+<details>
+<summary>Unemployed villager gifts</summary>
+
+- Red sand
+- Bone block
+- Dead bush
+- Terracotta
+- Gold ore
+
+</details>
+
+### Beach
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Beach | vanilla Minecraft |
+| Stony shore | vanilla Minecraft |
+| Gravel beach | Terralith |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Nautilus shell
+- Turtle scute
+- Kelp
+- Glass bottle
+- Seagrass
+- Prismarine crystals
+- Prismarine shard
+
+</details>
+
+<details>
+<summary>Unemployed villager</summary>
+
+- Nautilus shell
+- Turtle scute
+- Glass bottle
+- Sand
+- Prismarine crystals
+- Prismarine shard
+
+</details>
+
+### Cherry
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Cherry grove | vanilla Minecraft |
+| Sakura grove | Terralith |
+| Sakura valley | Terralith |
+| Snowy cherry grove | Terralith |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Pink petals
+- Wheat seeds
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Cherry sapling
+- Grass block
+
+</details>
+
+### Dark forest
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Dark forest | vanilla Minecraft |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Lily of the valley
+- Red mushroom
+- Brown mushroom
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Brown mushroom block
+- Red mushroom block
+- Mushroom stem
+- Dark oak sapling
+- Birch sapling
+- Oak sapling
+- Rose bush
+- Peony
+- Lilac
+
+</details>
+
+### Desert
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+| Desert | vanilla Minecraft |
+| Dryland | Biomes O' Plenty |
+| Lush desert | Biomes O' Plenty |
+| Desert oasis | Terralith |
+| Desert spires  | Terralith |
+| Lush desert | Terralith |
+| Sandstone valley | Terralith |
+| Ancient sands | Terralith |
+| Desert canyon | Terralith |
+| Shrubland | Cliff Under a Tree |
+
+</details>
+<details>
+<summary>Baby villager</summary>
+
+- Dead bush
+- Cactus
+- Carrot
+- Clay ball
+
+</details>
+<details>
+<summary>Unemployed villager</summary>
+
+- Sand
+- Bone block
+- Cactus
+- Dead bush
+- Rabbit meat
+- Rabbit foot
+- Rabbit hide
+
+</details>
+
+### The End
+
+<details>
+<summary>Included biome(s)</summary>
+
+| Biome | Source |
+|---|---|
+
+</summary>
