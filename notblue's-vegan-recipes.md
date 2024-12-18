@@ -1,7 +1,12 @@
 # Vegan Recipes
 
 ### Full List of Craftable Items
-- Armadillo scute
+<details>
+<summary>Armadillo scute</summary>
+
+</details>
+
+
 - Black dye
 - Blaze rod
 - Breeze rod
