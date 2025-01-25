@@ -47,34 +47,154 @@
 - **Packs:** notblue's Vegan Recipes, Vegan Hostile Mob Drops
 - **Ingredients:** Rotten flesh
 - **Notes:** This recipe works with a campfire or furnace.
-
+</details>
+<details>
+<summary>
 - Leather
+</summary>
+</details>
+<details>
+<summary>
 - Sponge
+</summary>
+</details>
+<details>
+<summary>
 - Dragon breath
+</summary>
+</details>
+<details>
+<summary>
 - Ender pearl
+</summary>
+</details>
+<details>
+<summary>
 - Rabbit foot
+</summary>
+</details>
+<details>
+<summary>
 - Rabbit hide
+</summary>
+</details>
+<details>
+<summary>
 - Ghast tear
+</summary>
+</details>
+<details>
+<summary>
 - Gunpowder
+</summary>
+</details>
+<details>
+<summary>
 - Nether star
+</summary>
+</details>
+<details>
+<summary>
 - Ochre froglight
+</summary>
+</details>
+<details>
+<summary>
 - Pearlescent froglight
+</summary>
+</details>
+<details>
+<summary>
 - Verdant froglight
+</summary>
+</details>
+<details>
+<summary>
 - Phantom membrane
+</summary>
+</details>
+<details>
+<summary>
 - Rotten flesh
+</summary>
+</details>
+<details>
+<summary>
 - Shulker shell
+</summary>
+</details>
+<details>
+<summary>
 - Spider eye
+</summary>
+</details>
+<details>
+<summary>
 - Totem of undying
+</summary>
+</details>
+<details>
+<summary>
 - Trident
+</summary>
+</details>
+<details>
+<summary>
 - Cod
+</summary>
+</details>
+<details>
+<summary>
 - Pufferfish
+</summary>
+</details>
+<details>
+<summary>
 - Salmon
+</summary>
+</details>
+<details>
+<summary>
 - Tropical fish
+</summary>
+</details>
+<details>
+<summary>
 - Feather
+</summary>
+</details>
+<details>
+<summary>
 - Ink sac
+</summary>
+</details>
+<details>
+<summary>
 - Glow ink sac
+</summary>
+</details>
+<details>
+<summary>
 - Honey bottle
+</summary>
+</details>
+<details>
+<summary>
 - Honeycomb
+</summary>
+</details>
+<details>
+<summary>
 - Slime block
+</summary>
+</details>
+<details>
+<summary>
 - String
+</summary>
+</details>
+<details>
+<summary>
 - Turtle scute
+</summary>
+</details>
